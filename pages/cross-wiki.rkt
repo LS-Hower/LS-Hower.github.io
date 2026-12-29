@@ -25,7 +25,10 @@
       "维基媒体基金会（Wikimedia Foundation）"
       (list-unordered
         (hyperlink "维基百科（Wikipedia）" "https://zh.wikipedia.org/wiki/User:LS_Hower")
-        (hyperlink "[English] 维基百科（Wikipedia）" "https://en.wikipedia.org/wiki/User:LS_Hower")))
+        (hyperlink "[English] 维基百科（Wikipedia）" "https://en.wikipedia.org/wiki/User:LS_Hower")
+        (hyperlink "维基数据（Wikidata）" "https://www.wikidata.org/wiki/User:LS_Hower")
+        (hyperlink "维基共享资源（Wikimedia Commons）" "https://commons.wikimedia.org/wiki/User:LS_Hower")
+        (hyperlink "[English] 维基教科书（Wikibooks）" "https://en.wikibooks.org/wiki/User:LS_Hower")))
     (section
       "Miraheze"
       (list-unordered

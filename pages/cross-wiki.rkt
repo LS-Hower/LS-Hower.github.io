@@ -11,6 +11,8 @@
       #:numbered #f)
     (paragraph "如无特别提及，以下均为简体中文 wiki 页面，或多语言 wiki 的简体中文分站。英文站点另行标注，使用“[English]”。")
     (paragraph "Unless otherwise stated, the pages below are on Simplified Chinese wikis or are the Simplified Chinese editions of multilingual wikis. English-language sites are marked separately using “[English]”.")
+    (paragraph "对于维基媒体基金会网站，用户页都使用元维基上的全域用户页面。详见" (hyperlink "元维基站对这一机制的说明" "https://meta.wikimedia.org/wiki/Global_user_pages/zh") "。")
+    (paragraph "For Wikimedia Foundation websites, user pages utilize the global user page hosted on Meta-Wiki. See " (hyperlink "the explanation of this mechanism on Meta-Wiki site" "https://meta.wikimedia.org/wiki/Global_user_pages") " for detail.")
     (section
       "独立维基站（Independent wikis）"
       (list-unordered
@@ -24,6 +26,7 @@
     (section
       "维基媒体基金会（Wikimedia Foundation）"
       (list-unordered
+        (hyperlink "元维基（Meta-Wiki）" "https://meta.wikimedia.org/wiki/User:LS_Hower")
         (hyperlink "维基百科（Wikipedia）" "https://zh.wikipedia.org/wiki/User:LS_Hower")
         (hyperlink "[English] 维基百科（Wikipedia）" "https://en.wikipedia.org/wiki/User:LS_Hower")
         (hyperlink "维基数据（Wikidata）" "https://www.wikidata.org/wiki/User:LS_Hower")

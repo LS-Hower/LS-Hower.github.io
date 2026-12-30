@@ -48,9 +48,4 @@
     (section
       "Wikidot"
       (list-unordered
-        (hyperlink "[English] 用户信息页（User information page）" "https://www.wikidot.com/user:info/LS_Hower")))
-    (section
-      "ShoutWiki"
-      (list-unordered
-        (hyperlink "[English] ShoutWiki 中心站（ShoutWiki Hub）" "https://www.shoutwiki.com/wiki/User:LS_Hower")
-        (hyperlink "[English] LuaSTG Wiki" "https://luastg.shoutwiki.com/wiki/User:LS_Hower")))))
+        (hyperlink "[English] 用户信息页（User information page）" "https://www.wikidot.com/user:info/LS_Hower")))))
